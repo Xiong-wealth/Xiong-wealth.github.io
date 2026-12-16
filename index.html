@@ -219,6 +219,28 @@
       color: var(--muted);
       font-size: 0.85rem;
     }
+
+    /* ---------- Narrow screens ---------- */
+    @media (max-width: 520px) {
+      nav {
+        flex-wrap: wrap;
+        gap: 10px 0;
+      }
+
+      .logo { white-space: nowrap; }
+
+      .nav-links {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+      }
+
+      .nav-links a { margin-left: 0; }
+
+      .hero { padding: 56px 0 40px; }
+      .hero h1 { font-size: 1.9rem; }
+    }
   </style>
 </head>
 <body>
