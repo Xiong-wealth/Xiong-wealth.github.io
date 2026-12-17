@@ -167,6 +167,14 @@
 
     .project h3 { font-size: 1.05rem; margin-bottom: 8px; }
     .project p { color: var(--muted); font-size: 0.92rem; }
+    .project code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
 
     .project-links {
       display: flex;
@@ -306,9 +314,10 @@
           <h3>🎬 角色提示词引导器</h3>
           <p>
             A guided prompt workbench for character design: pick visual dimensions
-            step by step, cross-check 907 library prompts, and compile a character
-            prompt you can paste straight into an image or video model. Single
-            self-contained HTML page plus a zero-dependency local Python service.
+            step by step, cross-check a 907-prompt library index (31 public samples),
+            and compile a character prompt you can paste straight into an image or
+            video model. Single self-contained HTML page plus a zero-dependency local
+            Python service.
           </p>
           <p class="project-links">
             <a href="https://github.com/Xiong-wealth/character-prompt-guide" target="_blank" rel="noopener">Source</a>
@@ -318,8 +327,17 @@
         <div class="project">
           <h3>🧵 布娃娃战术小队</h3>
           <p>
-            A team course project built with my squad. My contribution: Module B —
-            I was responsible for that part of the build.
+            A three-person tactical squad crosses a 30&times;30&nbsp;m low-poly forest to
+            defuse mines, rescue downed teammates and capture the radio station —
+            TypeScript, Vite, Three.js, Rapier3D.
+            <br />
+            My contribution (Module B): I built the forest level in Three.js and
+            authored <code>level01.json</code> (spawn points, cover, 10 fixed mine
+            positions, the random-mine rules and seed, 8 enemy placements). I also
+            implemented <code>SquadManager</code> and <code>UnitMovement</code>:
+            right-click move orders, shift-queued waypoints, automatic cover-seeking,
+            3&ndash;6&nbsp;m group spacing, low-HP retreat, and the engineer's detector
+            auto-stop.
           </p>
           <p class="project-links">
             <a href="https://berhbro.github.io/ragdoll-tactics-squad/" target="_blank" rel="noopener">Live demo</a>
@@ -357,7 +375,7 @@
   <footer>
     <div class="container">
       <!-- EDIT: footer line -->
-      <p>© 2025 齐乙亿灵 · Built with plain HTML &amp; CSS · Published with GitHub Pages</p>
+      <p>© 2026 齐乙亿灵 · Built with plain HTML &amp; CSS · Published with GitHub Pages</p>
     </div>
   </footer>
 </body>
